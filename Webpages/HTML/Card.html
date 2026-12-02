@@ -19,9 +19,10 @@
 
 		<!-- Scripts -->
 		<script src="../JavaScript/MainScript.js"></script>
-		<script src="../JavaScript/Card.js"></script>
+		<script src="../JavaScript/Card.js" type="module"></script>
 
 		<script src="../JavaScript/Objects/SocialMedia.js" type="module"></script>
+		</script>
 
 
         <title>
@@ -33,30 +34,31 @@
 
 
 
-			<header>
-					<button onclick="ChangeView('home')" class="headerButton">
-						<h3>
+			<header>							
+					<button class="headerButton" id="home">
+						<h3 class="headerText">
 							Home
 						</h3>
 					</button>
 
-					<button onclick="ChangeView('formal')" class="headerButton">
-						<h3>
+					<button class="headerButton" id="formal">
+						<h3 class="headerText">
 							Formal
 						</h3>
 					</button>
-<!--
-					<button onclick="ChangeView('informal')" class="headerButton">
-						<h3>
+
+					<!--
+					<button class="headerButton" id="informal">
+						<h3 class="headerText">
 							Informal
 						</h3>
 					</button>
--->
+					-->
 
 			</header>
 
 			<main>
-				<section id="home">
+				<section id="homeContents">
 
 					<div>
 						<h1 class="headerTitle">
@@ -70,7 +72,7 @@
 
 					<div>
 
-					<div>
+					<div class="cardText">
 						<p>
 							Salutations! I am a social game developer with a long-lasting interest in art.
 						</p>
@@ -78,22 +80,8 @@
 							You can navigate between both professional and unprofessional websites by pressing the buttons below! 
 						</p>
 					</div>
-						<div class="homeContents">
+						<div id="homeDirections">
 
-								<a onclick="ChangeView('formal')">
-									<h4>
-										Go to Formal
-									</h4>
-								</a>
-								<div>
-								</div>
-								<!--
-								<a onclick="ChangeView('informal')">
-									<h4>
-										Go to Informal
-									</h4>
-								</a>
-								-->
 						</div>
 
 								<a href="Credits.html">
@@ -111,7 +99,7 @@
 					</div>
 				</section>
 
-				<section id="formal">
+				<section id="formalContents">
 						<h1 class="headerTitle">
 	
 							Felithiamity.
@@ -172,9 +160,11 @@
 						</div>
 						</div>
 						
-						<p> 
-						You can find out more information by visiting the pages below, in addition to learning more about who I am and how I work!
-						</p>
+						<div class="cardText">
+							<p> 
+							You can find out more information by visiting the pages below, in addition to learning more about who I am and how I work!
+							</p>
+						</div>
 						<div class="websiteContents">
 
 								<a href="Professional/Resume.html">
@@ -196,7 +186,7 @@
 					</div>
 				</section>
 
-				<section id="informal">
+				<section id="informalContents">
 					<div class="header" id="informalHeader">
 						<div>
 							<h1 class="headerTitle">
@@ -215,9 +205,11 @@
 					<div class="headerContents">
 
 
+						<div class="cardText">
 						<p>
 							Salutations! I am Felithiamity. A Canadian Game Developer who prides themselves in both the cartoony, dark, and stupid. I also like drawing from time to time and have developing lore. 
 						</p>
+						</div>
 
 						<div id="informalList" class="cardList">
 						<p>
@@ -250,14 +242,16 @@
 						</p>
 						</div>
 						
+						<div class="cardText">
 						<p>
 							I serve platforms to give voices to sane and caring individuals with a socially stunted childhood on the world's most unstable homeserver ever!.
 						</p>
+						</div>
 
 						<p>
 							You can find out more by stepping into my website.
 						</p>
-						<div class="websiteContents">
+						<div class="websiteContents" id="informal">
 
 								<a href="UnProfessional/AboutMe.html">
 									About Me

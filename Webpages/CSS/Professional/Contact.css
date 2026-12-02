@@ -16,6 +16,8 @@ img
 
 #name, #email
 {
+	gap: 0.5cm;
+	margin:auto;
 	justify-self: center;
 	grid-template-columns: 20% 90%;
 
@@ -38,6 +40,11 @@ img
 {
 	display: grid;
 	justify-content: center;
+}
+
+.socialMedia
+{
+	display:grid;
 }
 
 #submit > *
