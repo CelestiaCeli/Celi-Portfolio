@@ -1,10 +1,11 @@
 const DEFAULT_HIGHFADE = 100;
 const DEFAULT_LOWFADE = 0;
-const DEFAULT_TIME = 5;
+const DEFAULT_TIME = 4;
 const MILISECOND_AMPLIFIER = 100;
 
 export default class Fader 
 {
+
 	constructor(_lowFade, _highFade, _time) 
 	{
 		this.SetFadeAmt(_lowFade, _highFade);
@@ -52,6 +53,7 @@ export default class Fader
 		const lowOpacity = { opacity: lowFadePercent };
 		const highOpacity = { opacity: highFadePercent };
 
+		console.log(this.lowFade);
 		const fadeInAnim = [lowOpacity, highOpacity];
 		const fadeOutAnim = [highOpacity, lowOpacity];
 		var element = null;

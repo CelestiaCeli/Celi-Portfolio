@@ -1,40 +1,39 @@
 import Fader from "./Fader.js"
+const AFFIX = "Contents"
 const DEFAULT_HIGHFADE = 100;
 const DEFAULT_LOWFADE = 0;
-const DEFAULT_TIME = 5;
-const MILISECOND_AMPLIFIER = 100;
+const DEFAULT_TIME = 4;
 
 export default class SectionFader extends Fader
 {
-	
+
 	constructor(_focusedID, _groupName)
 	{
 		var element = document.getElementById(_focusedID);
-		super(element, 0, 100, 0.1);
+		super(DEFAULT_LOWFADE, DEFAULT_HIGHFADE, 3.5);
+		this.currAttrib = " ";
 		this.focusedID = _focusedID;
 		this.groupName = _groupName;
 		addEventListener("click", (event) => { this.ChangeView(event); });
-
-		this.element = document.getElementById(this.focusedID + "Contents");
+		this.element = document.getElementById(this.focusedID + AFFIX);
 		this.AutoStart();
 	}
 
 	Show()
 	{
-		this.on = true;
+		this.fadeOut = true;
+		this.element.style.visibility = "visible";
+		this.element.style.pointerEvents = "visible";
 		this.GenerateFade(this.element);
 	}
 
 	Hide()
 	{
-		this.on = false;
+		this.fadeOut = false;
+		this.element.style.pointerEvents = "none";
 		this.GenerateFade(this.element);
 	}
 
-	HideAll()
-	{
-		this.on = false;
-	}
 	
 	ShowInstant()
 	{
@@ -48,15 +47,20 @@ export default class SectionFader extends Fader
 
 	ChangeView(category)
 	{
-		if (event.target.className == this.groupName)
+		if (this.currAttrib != event.target.getAttribute('id'))
 		{
-			if (event.target.getAttribute('id') == this.focusedID)
+			this.currAttrib = event.target.getAttribute('id')
+			if (event.target.className == this.groupName)
 			{
-				this.ShowInstant();
-			}
-			else
-			{
-				this.HideInstant();
+				if (this.currAttrib == this.focusedID)
+				{
+					
+					this.Show();
+				}
+				else
+				{
+					this.Hide();
+				}
 			}
 		}
 	}
@@ -83,11 +87,10 @@ export default class SectionFader extends Fader
 		if (segments.length > 1 )
 			section = segments.pop();
 		else
-			section = "home";
-		
+			section = "homeContents";
 		console.log(section);
-
-		if (section == this.focusedID)
+		console.log(this.focusedID);
+		if (section == this.focusedID + AFFIX)
 		{
 			this.ShowInstant();
 		}

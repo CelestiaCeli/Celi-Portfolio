@@ -4,8 +4,7 @@ function onLoad()
 {
 	try
 	{
-		let titleFade = ObjectFader.FadeOnly(document.getElementById('title'), 0, 100);
-		addEventListener('scroll', (event) => { titleFade.OnScroll() });
+		let titleFade = ObjectFader.FadeActionOnly(document.getElementById('title'), 0, 100, 'scroll');
 	}
 	catch
 	{

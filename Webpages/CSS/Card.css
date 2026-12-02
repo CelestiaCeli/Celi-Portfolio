@@ -9,8 +9,14 @@ body
 
 }
 
-/* Header */
+.cardText > *
+{
+	width: 85%;
+	margin:auto;
+}
 
+
+/* Header */
 	Header
 	{
 		display: grid;
@@ -56,12 +62,6 @@ main
 {
 	pointer-events:none;
 }
-
-#informalContents
-{
-	visibility: hidden;
-}
-
 
 main > *
 {
@@ -174,4 +174,9 @@ li
 #textSide
 {
 	display: grid;
+}
+
+#informal.websiteContents
+{
+	grid-template-columns: auto auto auto auto;
 }
