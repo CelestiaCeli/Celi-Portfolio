@@ -79,6 +79,8 @@
 	animation: fadeinRight 1.5s;
 }
 
+
+
 #recentProjectContents
 {
 	display: grid;
@@ -132,27 +134,31 @@
 
 #recentProjectButtons > *
 {
-
-	z-index: -0;
+	width: 17vw;
+	margin-left: -5vw;
+	font-size: 150%;
 }
 
 @media screen and (max-width: 800px) {
 #recentProjectButtons > *
 {
-
-	transform: scale(1.25);
+	width: 17vw;
+	margin-left: -5vw;
+	font-size: 150%;
 }
 #recentProjectButtons
 {
-	gap: 1.5cm;
+	gap: 4cm;
 	margin-right: 0cm;
 	justify-content: center;
 }
 }
 
 @media screen and (min-width: 800px) {
-#recentProjectButtons > *
-{
-	transform: scale(1.6);
-}
+	#recentProjectButtons > *
+	{
+		width: 17vw;
+		margin-left: -5vw;
+		font-size: 150%;
+	}
 }
