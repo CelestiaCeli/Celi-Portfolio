@@ -84,12 +84,19 @@
 #recentProjectContents
 {
 	display: grid;
-	grid-template-columns: 65% 35%;
+	grid-template-columns: 35% 35% 35%;
 	gap: 0.0cm;
 	justify-items: center;
 	margin-top: 0.5cm;
 	margin-right: 1cm;
 	justify-content: right;
+}
+
+#recentProjectContents video
+{
+	align-self: center;
+	margin-left: 60%;
+	margin-top: 15%;
 }
 
 #projectBiography
@@ -140,6 +147,16 @@
 }
 
 @media screen and (max-width: 800px) {
+
+
+#recentProjectContents
+{
+	grid-template-columns: 65% 35%;
+}
+#recentProjectContents video
+{
+	display:none;
+}
 #recentProjectButtons > *
 {
 	width: 17vw;
