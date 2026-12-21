@@ -79,15 +79,24 @@
 	animation: fadeinRight 1.5s;
 }
 
+
+
 #recentProjectContents
 {
 	display: grid;
-	grid-template-columns: 65% 35%;
+	grid-template-columns: 35% 35% 35%;
 	gap: 0.0cm;
 	justify-items: center;
 	margin-top: 0.5cm;
 	margin-right: 1cm;
 	justify-content: right;
+}
+
+#recentProjectContents video
+{
+	align-self: center;
+	margin-left: 60%;
+	margin-top: 15%;
 }
 
 #projectBiography
@@ -132,27 +141,41 @@
 
 #recentProjectButtons > *
 {
-
-	z-index: -0;
+	width: 17vw;
+	margin-left: -5vw;
+	font-size: 150%;
 }
 
 @media screen and (max-width: 800px) {
+
+
+#recentProjectContents
+{
+	grid-template-columns: 65% 35%;
+}
+#recentProjectContents video
+{
+	display:none;
+}
 #recentProjectButtons > *
 {
-
-	transform: scale(1.25);
+	width: 17vw;
+	margin-left: -5vw;
+	font-size: 150%;
 }
 #recentProjectButtons
 {
-	gap: 1.5cm;
+	gap: 4cm;
 	margin-right: 0cm;
 	justify-content: center;
 }
 }
 
 @media screen and (min-width: 800px) {
-#recentProjectButtons > *
-{
-	transform: scale(1.6);
-}
+	#recentProjectButtons > *
+	{
+		width: 17vw;
+		margin-left: -5vw;
+		font-size: 150%;
+	}
 }

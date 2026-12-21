@@ -56,20 +56,17 @@
 		{
 			display: grid;
 			grid-template-columns: auto auto auto;
-			gap: 1vw;
+			gap: 3vw;
 			align-items: center;
 			justify-self:center; 
 		}
 
-		#contextMenu
+		.contextMenu
 		{
+			gap: 20%;
 			justify-self: center;
+			display: flex;
 		}
-
-		#copyright, #contextOptions
-		{
-			margin-bottom: 1.0vw;
-		}	
 
 		#contextOptions a p
 		{
