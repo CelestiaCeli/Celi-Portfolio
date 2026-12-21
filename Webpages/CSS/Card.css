@@ -89,6 +89,15 @@ main > *
 	margin: 1cm;
 }
 
+.websiteContents a
+{
+	color:cyan;
+}
+.websiteContents a:hover
+{
+	color:aliceblue;
+}
+
 .homeContents
 {
 	display: grid;
